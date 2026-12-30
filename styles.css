@@ -145,3 +145,61 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* FINAL MOBILE WIDTH AND NAVIGATION FIX */
+
+@media screen and (max-width: 600px) {
+
+    html,
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    .site-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+
+        width: 100%;
+        max-width: none;
+        height: 68px;
+
+        margin: 0;
+        padding: 0 20px;
+
+        transform: none;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        box-sizing: border-box;
+        z-index: 9999;
+    }
+
+    .brand {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .menu-toggle {
+        display: block;
+        flex-shrink: 0;
+        margin-left: auto;
+        position: relative;
+        z-index: 10000;
+        color: #edf4ff;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 68px;
+        left: 12px;
+        right: 12px;
+        width: auto;
+    }
+
+}
