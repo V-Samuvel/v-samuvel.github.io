@@ -110,10 +110,47 @@
 
 
 
-@media (max-width: 700px) {
+@media (max-width: 600px) {
   .certifications-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* FIX UNWANTED HORIZONTAL PAGE MOVEMENT */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+    position: relative;
+}
+
+@media screen and (max-width: 600px) {
+
+    .site-header {
+        left: 0;
+        right: 0;
+        width: 100%;
+        max-width: 100%;
+        transform: none;
+        box-sizing: border-box;
+    }
+
+    .ambient {
+        max-width: 100%;
+        pointer-events: none;
+    }
+
+    .hero-visual {
+        transform: none;
+    }
+
 }
 
 
