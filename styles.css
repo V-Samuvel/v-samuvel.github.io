@@ -1273,3 +1273,111 @@ code {
         animation: none !important;
     }
 }
+
+/* MOBILE AND DESKTOP NAVIGATION FINAL CORRECTION */
+
+/* Prevent horizontal scrolling */
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden !important;
+}
+
+body {
+    position: relative;
+}
+
+/* Desktop navigation */
+@media screen and (min-width: 601px) {
+
+    .site-header {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        max-width: none !important;
+        height: 78px !important;
+
+        padding-left: max(28px, calc((100% - 1160px) / 2)) !important;
+        padding-right: max(28px, calc((100% - 1160px) / 2)) !important;
+
+        margin: 0 !important;
+        transform: none !important;
+        box-sizing: border-box !important;
+    }
+
+    .menu-toggle {
+        display: none !important;
+    }
+
+    .nav-links {
+        display: flex !important;
+    }
+}
+
+/* Mobile navigation */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding-top: 68px !important;
+    }
+
+    .site-header {
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        right: 0 !important;
+
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 68px !important;
+
+        padding: 0 20px !important;
+        margin: 0 !important;
+
+        transform: none !important;
+        box-sizing: border-box !important;
+
+        display: flex !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+
+        z-index: 9999 !important;
+    }
+
+    .menu-toggle {
+        display: block !important;
+        visibility: visible !important;
+        opacity: 1 !important;
+        flex-shrink: 0 !important;
+        margin-left: auto !important;
+        position: relative !important;
+        z-index: 10000 !important;
+    }
+
+    .nav-links {
+        display: none !important;
+        position: absolute !important;
+        top: 68px !important;
+        left: 12px !important;
+        right: 12px !important;
+        width: auto !important;
+        flex-direction: column !important;
+    }
+
+    .nav-links.open {
+        display: flex !important;
+    }
+
+    .ambient {
+        max-width: 100% !important;
+        pointer-events: none !important;
+    }
+
+    .hero-visual {
+        transform: none !important;
+    }
+}
